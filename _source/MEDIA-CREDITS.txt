@@ -1,0 +1,23 @@
+pf-jd-1: https://www.pexels.com/photo/8453801/
+pf-jd-2: https://www.pexels.com/photo/10558599/
+pf-jd-3: https://www.pexels.com/photo/8353772/
+pf-rl-1: https://www.pexels.com/photo/3791246/
+pf-rl-2: https://www.pexels.com/photo/14098466/
+pf-rl-3: https://www.pexels.com/photo/7964541/
+pf-nk-1: https://www.pexels.com/photo/4914808/
+pf-nk-2: https://www.pexels.com/photo/442150/
+pf-nk-3: https://www.pexels.com/photo/1148820/
+ix-retail: https://www.pexels.com/photo/135620/
+ix-net: https://www.pexels.com/photo/41101417/
+ix-dc: https://www.pexels.com/photo/4508751/
+ix-tech: https://www.pexels.com/photo/16129728/
+ct-support: https://www.pexels.com/photo/7709148/
+ct-project: https://www.pexels.com/photo/7792841/
+ct-field: https://www.pexels.com/photo/15483316/
+ct-form: https://www.pexels.com/photo/1181354/
+city-london: https://www.pexels.com/photo/36810551/
+city-dubai: https://www.pexels.com/photo/7169936/
+city-uz: https://www.pexels.com/photo/19227978/
+city-manila: https://www.pexels.com/photo/36835100/
+city-karachi: https://www.pexels.com/photo/33045005/
+videos (Mixkit): pf-hero 23218, ct-hero 21400, ct-onsite 23375
