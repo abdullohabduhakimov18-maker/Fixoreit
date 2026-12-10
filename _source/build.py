@@ -212,7 +212,7 @@ def footer():
     <div class="f-grid">
       <div class="f-brand">
         <img src="assets/logo-light.png" alt="Fixore IT Global Services" width="400" height="193" loading="lazy">
-        <p>IT, network and desktop support for enterprises, delivered on-site and remotely across APAC, EMEA, LATAM and North America.</p>
+        <p>IT, network and desktop support for enterprises, delivered on-site and remotely for clients worldwide.</p>
       </div>
       <div class="f-col">
         <h4>Company</h4>
@@ -241,7 +241,6 @@ def footer():
     </div>
     <div class="f-bottom">
       <span>© <span class="yr">2026</span> Fixore IT Global Services. All rights reserved.</span>
-      <span class="regions"><span>APAC</span><span>EMEA</span><span>LATAM</span><span>North America</span></span>
     </div>
   </div>
 </footer>
@@ -315,7 +314,7 @@ def home():
         "url": DOMAIN, "logo": DOMAIN + "/assets/logo.png",
         "email": "official@fixoreit.com", "telephone": "+420 608 095 096",
         "address": {"@type": "PostalAddress", "streetAddress": "71-75 Shelton Street, Covent Garden", "addressLocality": "London", "addressCountry": "GB"},
-        "areaServed": ["APAC", "EMEA", "LATAM", "North America"]
+        "areaServed": "Worldwide"
     })
     names = ''.join(f'<span>{n}</span>' for n in CLIENTS)
     hubs = ''.join(f'''
@@ -339,7 +338,7 @@ def home():
     picons = ['file', 'pin', 'cog', 'tick']
     steps_html = '\n'.join(f'''      <div class="pcard pc{i+1}"><div class="pc-top"><span class="pc-n">0{i+1}</span><span class="pc-ic">{ic(picons[i])}</span></div><h3>{t}</h3><p>{d}</p></div>''' for i, (t, d) in enumerate(steps))
     return head('Fixore IT Global Services | Global IT Field Services & Infrastructure Support',
-                'Fixore IT Global Services delivers on-site and remote IT, network and desktop support for enterprises across APAC, EMEA, LATAM and North America.',
+                'Fixore IT Global Services delivers on-site and remote IT, network and desktop support for enterprises worldwide.',
                 'index.html', f'<script type="application/ld+json">{org}</script>\n') + header('index.html') + f'''
 <main>
 <!-- ================= HERO ================= -->
@@ -355,7 +354,7 @@ def home():
         <span class="ghost" aria-hidden="true">Infrastructure that keeps your business<br><span>connected.</span></span>
         <span class="typed" aria-hidden="true"><span class="t-base"></span><br><span class="t-word"></span><i class="caret"></i></span>
       </h1>
-      <p class="lead lr">Secure, scalable systems backed by worldwide expertise — delivering mission-critical IT infrastructure across APAC, EMEA, LATAM and North America.</p>
+      <p class="lead lr">Secure, scalable systems backed by worldwide expertise — delivering mission-critical IT infrastructure wherever our clients operate.</p>
       <div class="hero-acts lr">
         <a href="contact.html#form" class="start">Start your project {ARROW}</a>
         <a href="services.html" class="btn btn-ghost">Explore services</a>
