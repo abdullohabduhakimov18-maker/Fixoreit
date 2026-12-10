@@ -32,6 +32,7 @@ def swap_imgs(text, base=''):
         p = m.group(1)
         rel = os.path.normpath(os.path.join(base, p)) if base else p
         if not os.path.isfile(os.path.join(SRC, rel)): return p
+        if re.search(r'(favicon|apple-touch-icon)', rel): copy(rel); return p   # icons stay PNG for iOS
         new = webp(rel)
         return os.path.relpath(new, base) if base else new
     return IMG_RE.sub(r, text)
