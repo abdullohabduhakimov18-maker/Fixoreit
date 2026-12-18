@@ -16,29 +16,28 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=d502968a">
+<script>!function(){var c=navigator.connection;if(c&&(c.saveData||/2g|3g/.test(c.effectiveType||"")))document.documentElement.classList.add("lite")}()</script>
+<link rel="preload" href="assets/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=e2496b10">
 </head>
 <body>
 <header class="navbar" id="navbar">
   <nav class="nav-shell" aria-label="Main navigation">
-    <a href="index.html" class="nb-brand" aria-label="Fixore IT Global Services – Home"><img class="logo-dark" src="assets/logo.webp" alt="Fixore IT Global Services" width="400" height="193"><img class="logo-light" src="assets/logo-light.webp" alt="" aria-hidden="true" width="400" height="193"></a>
+    <a href="/" class="nb-brand" aria-label="Fixore IT Global Services – Home"><img class="logo-dark" src="assets/logo.webp" alt="Fixore IT Global Services" width="400" height="193"><img class="logo-light" src="assets/logo-light.webp" alt="" aria-hidden="true" width="400" height="193"></a>
     <ul class="nav-links">
       <span class="pill" aria-hidden="true"></span>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About Us</a></li>
-      <li><a href="services.html" class="active" aria-current="page">Services</a></li>
-      <li><a href="portfolio.html">Portfolio</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/services" class="active" aria-current="page">Services</a></li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/contact">Contact</a></li>
     </ul>
     <form class="nb-search" role="search">
       <input type="search" name="q" placeholder="Search services…" aria-label="Search the site" autocomplete="off">
       <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <button class="go" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </form>
-    <a href="contact.html#form" class="nb-cta">Get a Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="/contact#form" class="nb-cta">Get a Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <button class="toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-panel"><span></span><span></span><span></span></button>
   </nav>
   <div class="mobile-panel" id="mobile-panel"><div class="mobile-inner"></div></div>
@@ -52,11 +51,11 @@
   <span class="svh-shade" aria-hidden="true"></span>
   <div class="wrap sv-hero-in">
     <div class="svh-copy">
-      <div class="crumbs"><a href="index.html">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Services</span></div>
+      <div class="crumbs"><a href="/">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Services</span></div>
       <span class="kicker">Our services</span>
       <h1><span class="ln"><span>Five services.</span></span><span class="ln"><span><em>One accountable team.</em></span></span></h1>
       <p>Deployment, infrastructure, support, maintenance and asset lifecycle, delivered on-site and remotely to the service levels you set.</p>
-      <div class="svh-acts"><a href="#stack" class="btn btn-white">Explore the services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contact.html#form" class="btn btn-ghost">Request a quote</a></div>
+      <div class="svh-acts"><a href="#stack" class="btn btn-white">Explore the services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="/contact#form" class="btn btn-ghost">Request a quote</a></div>
       <div class="svh-meta"><span><b>24/7</b> support desk</span><span><b>SBD · NBD</b> dispatch</span><span><b>3,000+</b> engineers</span></div>
     </div>
   </div>
@@ -81,9 +80,9 @@
             <p class="sc-short">End-to-end management of IT systems, including deployments, upgrades and on-site infrastructure moves, with no interruption to your business.</p>
             <span class="sc-lbl">What’s included</span>
             <ul class="sc-incl"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Multi-site hardware rollouts</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>System upgrades & refreshes</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Office setups & relocations</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>On-site infrastructure moves</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Continuous monitoring</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Multi-country project coordination</li></ul>
-            <div class="sc-foot"><a href="contact.html?service=IT+Management+%26+Deployment#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>System Deployment</span><span>Infrastructure Management</span><span>Continuous Monitoring</span></div></div>
+            <div class="sc-foot"><a href="/contact?service=IT+Management+%26+Deployment#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>System Deployment</span><span>Infrastructure Management</span><span>Continuous Monitoring</span></div></div>
           </div>
-          <div class="sc-vis" data-bg="assets/img/tech-server-lg.webp">
+          <div class="sc-vis" data-bg="assets/img/tech-server-lg.webp" data-bgm="assets/img/tech-server-md.webp">
             <span class="sc-vshade"></span>
             <span class="sc-big" aria-hidden="true">01</span>
 <div class="sw w-deploy"><div class="sw-h"><span class="sw-live"></span>Rollout tracker<small>4 sites</small></div><ul><li><span>Site 01</span><i style="--w:100%;--dl:0.0s"></i><b>100%</b></li><li><span>Site 02</span><i style="--w:86%;--dl:0.35s"></i><b>86%</b></li><li><span>Site 03</span><i style="--w:64%;--dl:0.7s"></i><b>64%</b></li><li><span>Site 04</span><i style="--w:38%;--dl:1.0499999999999998s"></i><b>38%</b></li></ul></div>
@@ -100,9 +99,9 @@
             <p class="sc-short">IT infrastructure designed, built and optimised around your goals: high performance, easy growth and compliance with standards.</p>
             <span class="sc-lbl">What’s included</span>
             <ul class="sc-incl"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Network design & installation</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Rack, stack & structured cabling</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Switch, router & firewall setup</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Server & data centre support</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Performance optimisation</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Backup & recovery setup</li></ul>
-            <div class="sc-foot"><a href="contact.html?service=Infrastructure+Build+%26+Configuration#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>Network Design</span><span>Performance Optimization</span><span>Scalability</span></div></div>
+            <div class="sc-foot"><a href="/contact?service=Infrastructure+Build+%26+Configuration#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>Network Design</span><span>Performance Optimization</span><span>Scalability</span></div></div>
           </div>
-          <div class="sc-vis" data-bg="assets/img/server-rack-lg.webp">
+          <div class="sc-vis" data-bg="assets/img/server-rack-lg.webp" data-bgm="assets/img/server-rack-md.webp">
             <span class="sc-vshade"></span>
             <span class="sc-big" aria-hidden="true">02</span>
 <div class="sw w-rack"><div class="sw-h"><span class="sw-live"></span>Rack 01<small>Configured</small></div><ul><li><span>U01</span><em></em><i style=--d:0.00s></i><i style=--d:0.23s></i><i style=--d:0.46s></i></li><li><span>U02</span><em></em><i style=--d:0.69s></i><i style=--d:0.92s></i><i style=--d:1.15s></i></li><li><span>U03</span><em></em><i style=--d:1.38s></i><i style=--d:0.00s></i><i style=--d:0.23s></i></li><li><span>U04</span><em></em><i style=--d:0.46s></i><i style=--d:0.69s></i><i style=--d:0.92s></i></li><li><span>U05</span><em></em><i style=--d:1.15s></i><i style=--d:1.38s></i><i style=--d:0.00s></i></li><li><span>U06</span><em></em><i style=--d:0.23s></i><i style=--d:0.46s></i><i style=--d:0.69s></i></li></ul><div class="sw-link"><span>Uplink</span><b><i></i></b></div></div>
@@ -119,9 +118,9 @@
             <p class="sc-short">Multi-level support across on-site, remote and network services, for fast response and reliable day-to-day operations.</p>
             <span class="sc-lbl">What’s included</span>
             <ul class="sc-incl"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>24/7 helpdesk & ticketing</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Remote troubleshooting</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>On-site desk-side support</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Hardware troubleshooting</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Network fault diagnosis</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Smart hands for remote teams</li></ul>
-            <div class="sc-foot"><a href="contact.html?service=End-User+%26+Network+Support#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>24/7 Support</span><span>Remote Assistance</span><span>On-site Response</span></div></div>
+            <div class="sc-foot"><a href="/contact?service=End-User+%26+Network+Support#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>24/7 Support</span><span>Remote Assistance</span><span>On-site Response</span></div></div>
           </div>
-          <div class="sc-vis" data-bg="assets/img/support-headset-lg.webp">
+          <div class="sc-vis" data-bg="assets/img/support-headset-lg.webp" data-bgm="assets/img/support-headset-md.webp">
             <span class="sc-vshade"></span>
             <span class="sc-big" aria-hidden="true">03</span>
 <div class="sw w-ticket"><div class="sw-h"><span class="sw-live"></span>Support request<small>Priority</small></div><ol><li style="--n:0"><span></span><b>Request logged</b></li><li style="--n:1"><span></span><b>Engineer assigned</b></li><li style="--n:2"><span></span><b>On site</b></li><li style="--n:3"><span></span><b>Resolved</b></li></ol></div>
@@ -138,9 +137,9 @@
             <p class="sc-short">Break-fix repairs and Install, Move, Add, Change work that keeps equipment healthy and downtime to a minimum.</p>
             <span class="sc-lbl">What’s included</span>
             <ul class="sc-incl"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Break-fix hardware repair</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Install, move, add & change</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Preventive maintenance</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>System & firmware updates</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Printer & peripheral support</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Spare-part replacement</li></ul>
-            <div class="sc-foot"><a href="contact.html?service=Maintenance+%26+IMAC+Services#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>Hardware Repair</span><span>System Updates</span><span>Preventive Maintenance</span></div></div>
+            <div class="sc-foot"><a href="/contact?service=Maintenance+%26+IMAC+Services#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>Hardware Repair</span><span>System Updates</span><span>Preventive Maintenance</span></div></div>
           </div>
-          <div class="sc-vis" data-bg="assets/img/laptop-repair-lg.webp">
+          <div class="sc-vis" data-bg="assets/img/laptop-repair-lg.webp" data-bgm="assets/img/laptop-repair-md.webp">
             <span class="sc-vshade"></span>
             <span class="sc-big" aria-hidden="true">04</span>
 <div class="sw w-imac"><div class="sw-h"><span class="sw-live"></span>Work order<small>IMAC</small></div><ul><li style="--n:0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>Install</li><li style="--n:1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>Move</li><li style="--n:2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>Add</li><li style="--n:3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>Change</li></ul></div>
@@ -157,9 +156,9 @@
             <p class="sc-short">Secure removal, reuse, disposal and resale of IT equipment, following data security and environmental standards.</p>
             <span class="sc-lbl">What’s included</span>
             <ul class="sc-incl"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Asset tracking & inventory</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Secure collection & removal</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Data-bearing device handling</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Reuse & redeployment</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Resale of retired equipment</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Eco-friendly disposal</li></ul>
-            <div class="sc-foot"><a href="contact.html?service=Asset+Lifecycle+%26+Recycling#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>Asset Tracking</span><span>Data Security</span><span>Eco-Friendly Disposal</span></div></div>
+            <div class="sc-foot"><a href="/contact?service=Asset+Lifecycle+%26+Recycling#form" class="sc-btn">Request this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="sc-tags"><span>Asset Tracking</span><span>Data Security</span><span>Eco-Friendly Disposal</span></div></div>
           </div>
-          <div class="sc-vis" data-bg="assets/img/recycling-lg.webp">
+          <div class="sc-vis" data-bg="assets/img/recycling-lg.webp" data-bgm="assets/img/recycling-md.webp">
             <span class="sc-vshade"></span>
             <span class="sc-big" aria-hidden="true">05</span>
 <div class="sw w-life"><div class="sw-h"><span class="sw-live"></span>Asset lifecycle<small>Tracked</small></div><div class="lf"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="46"/><circle class="arc" cx="60" cy="60" r="46" pathLength="100"/></svg><i class="lf-dot"></i><span class="st s0">Collect</span><span class="st s1">Wipe</span><span class="st s2">Reuse</span><span class="st s3">Recycle</span><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L5.4 12"/><path d="m8.6 7.8 1.9-3.3a1.8 1.8 0 0 1 3.1 0l1.1 1.9"/><path d="M14 19h5.2a1.8 1.8 0 0 0 1.6-2.7l-1.4-2.4"/><path d="m11 16-3 3 3 3M16.2 4.9l1.1 4-4 1M3.6 11.1l1.8 3.8 3.7-1.7"/></svg></b></div></div>
@@ -173,7 +172,7 @@
 
 <!-- ================= SERVICE LEVELS ================= -->
 <section class="sl3" id="models">
-  <video data-lazy preload="none" data-autoplay class="sl3-video" muted loop playsinline poster="assets/levels-poster.webp" aria-hidden="true"><source data-src="levels-bg-m.mp4" type="video/mp4" media="(max-width:700px)"><source data-src="levels-bg.mp4" type="video/mp4"></video>
+  <video data-poster="assets/levels-poster.webp" data-posterm="assets/levels-poster-m.webp" data-lazy preload="none" data-autoplay class="sl3-video" muted loop playsinline aria-hidden="true"><source data-src="levels-bg-m.mp4" type="video/mp4" media="(max-width:700px)"><source data-src="levels-bg.mp4" type="video/mp4"></video>
   <span class="sl3-shade" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sl3-head">
@@ -201,7 +200,7 @@
         <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Rollouts and refreshes</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Office moves and relocations</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>Multi-site programmes</li></ul>
       </article>
     </div>
-    <div class="sl3-note"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Not sure which level you need? Tell us about the job and we’ll recommend one.</span><a href="contact.html#form">Ask our team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="sl3-note"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Not sure which level you need? Tell us about the job and we’ll recommend one.</span><a href="/contact#form">Ask our team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
@@ -212,7 +211,7 @@
       <span class="kicker dk">FAQ</span>
       <h2 class="title">Questions we <em>hear most often.</em></h2>
       <p class="sub">Can’t find what you’re looking for? Send us your question and our team will get back to you.</p>
-      <a href="contact.html#form" class="btn btn-blue">Ask a question <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="/contact#form" class="btn btn-blue">Ask a question <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="fq-list">
       <details class="fq rv" open><summary><span class="fq-n">01</span><span class="fq-q">Which countries do you cover?</span><i></i></summary><div class="fq-a"><p>We support clients worldwide. Our own offices and hubs are in London, Dubai, the Philippines, Uzbekistan and Pakistan. In other countries we deliver through our vetted partner network, so you still get one point of contact and one standard of service.</p></div></details>
@@ -227,13 +226,13 @@
 
 <!-- ================= CLOSING ================= -->
 <section class="sv-cta">
-  <video data-lazy preload="none" data-autoplay class="svc-video" muted loop playsinline poster="assets/services-cta-poster.webp" aria-hidden="true"><source data-src="services-cta-m.mp4" type="video/mp4" media="(max-width:700px)"><source data-src="services-cta.mp4" type="video/mp4"></video>
+  <video data-poster="assets/services-cta-poster.webp" data-posterm="assets/services-cta-poster-m.webp" data-lazy preload="none" data-autoplay class="svc-video" muted loop playsinline aria-hidden="true"><source data-src="services-cta-m.mp4" type="video/mp4" media="(max-width:700px)"><source data-src="services-cta.mp4" type="video/mp4"></video>
   <span class="svc-shade" aria-hidden="true"></span>
   <div class="wrap svc-in">
     <span class="kicker">Not sure where to start?</span>
     <h2><span class="ln"><span>Tell us the problem.</span></span><span class="ln"><span><em>We’ll find the right service.</em></span></span></h2>
     <p>Describe the issue or the project and we’ll recommend the right approach, whether that’s a single visit or a full rollout.</p>
-    <div class="svc-acts"><a href="contact.html#form" class="btn btn-white">Request a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="mailto:support@fixoreit.com" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> support@fixoreit.com</a></div>
+    <div class="svc-acts"><a href="/contact#form" class="btn btn-white">Request a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="mailto:support@fixoreit.com" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> support@fixoreit.com</a></div>
   </div>
 </section>
 </main>
@@ -248,20 +247,20 @@
       <div class="f-col">
         <h4>Company</h4>
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/portfolio">Portfolio</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
       <div class="f-col">
         <h4>Services</h4>
         <ul>
-          <li><a href="services.html#deployment">IT Management & Deployment</a></li>
-          <li><a href="services.html#infrastructure">Infrastructure Build & Configuration</a></li>
-          <li><a href="services.html#support">End-User & Network Support</a></li>
-          <li><a href="services.html#imac">Maintenance & IMAC Services</a></li>
-          <li><a href="services.html#assets">Asset Lifecycle & Recycling</a></li>
+          <li><a href="/services#deployment">IT Management & Deployment</a></li>
+          <li><a href="/services#infrastructure">Infrastructure Build & Configuration</a></li>
+          <li><a href="/services#support">End-User & Network Support</a></li>
+          <li><a href="/services#imac">Maintenance & IMAC Services</a></li>
+          <li><a href="/services#assets">Asset Lifecycle & Recycling</a></li>
         </ul>
       </div>
       <div class="f-col">
@@ -279,6 +278,7 @@
     </div>
   </div>
 </footer>
-<script src="assets/site.js?v=f053bac2"></script>
+<script defer src="assets/site.js?v=d9fda6e0"></script>
+<script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 </body>
 </html>

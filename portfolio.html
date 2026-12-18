@@ -16,29 +16,30 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=d502968a">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700;800&display=swap" rel="stylesheet"></head>
+<script>!function(){var c=navigator.connection;if(c&&(c.saveData||/2g|3g/.test(c.effectiveType||"")))document.documentElement.classList.add("lite")}()</script>
+<link rel="preload" href="assets/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/pf-hero-poster-m.webp" as="image" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" href="assets/pf-hero-poster.webp" as="image" media="(min-width:701px)" fetchpriority="high">
+<link rel="stylesheet" href="assets/site.css?v=e2496b10">
+</head>
 <body>
 <header class="navbar" id="navbar">
   <nav class="nav-shell" aria-label="Main navigation">
-    <a href="index.html" class="nb-brand" aria-label="Fixore IT Global Services – Home"><img class="logo-dark" src="assets/logo.webp" alt="Fixore IT Global Services" width="400" height="193"><img class="logo-light" src="assets/logo-light.webp" alt="" aria-hidden="true" width="400" height="193"></a>
+    <a href="/" class="nb-brand" aria-label="Fixore IT Global Services – Home"><img class="logo-dark" src="assets/logo.webp" alt="Fixore IT Global Services" width="400" height="193"><img class="logo-light" src="assets/logo-light.webp" alt="" aria-hidden="true" width="400" height="193"></a>
     <ul class="nav-links">
       <span class="pill" aria-hidden="true"></span>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About Us</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="portfolio.html" class="active" aria-current="page">Portfolio</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/portfolio" class="active" aria-current="page">Portfolio</a></li>
+      <li><a href="/contact">Contact</a></li>
     </ul>
     <form class="nb-search" role="search">
       <input type="search" name="q" placeholder="Search services…" aria-label="Search the site" autocomplete="off">
       <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <button class="go" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </form>
-    <a href="contact.html#form" class="nb-cta">Get a Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="/contact#form" class="nb-cta">Get a Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <button class="toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-panel"><span></span><span></span><span></span></button>
   </nav>
   <div class="mobile-panel" id="mobile-panel"><div class="mobile-inner"></div></div>
@@ -47,13 +48,13 @@
 <main>
 <!-- ================= HERO: dispatch board ================= -->
 <section class="pf-hero">
-  <video preload="auto" class="pfh-video" muted loop playsinline autoplay poster="assets/pf-hero-poster.webp" aria-hidden="true"><source src="pf-hero-m.mp4" type="video/mp4" media="(max-width:700px)"><source src="pf-hero.mp4" type="video/mp4"></video>
+  <video style="--bg:url(/assets/pf-hero-poster.webp);--bgm:url(/assets/pf-hero-poster-m.webp)" data-hero preload="none" class="pfh-video" muted loop playsinline autoplay aria-hidden="true"><source data-src="pf-hero-m.mp4" type="video/mp4" media="(max-width:700px)"><source data-src="pf-hero.mp4" type="video/mp4"></video>
   <span class="pfh-shade" aria-hidden="true"></span>
   <span class="pfh-grid" aria-hidden="true"></span>
   <div class="wrap">
     <div class="pfh-top">
       <div>
-        <div class="crumbs"><a href="index.html">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Portfolio</span></div>
+        <div class="crumbs"><a href="/">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Portfolio</span></div>
         <span class="kicker">Portfolio</span>
         <h1><span class="ln"><span>Results delivered</span></span><span class="ln"><span><em>on site, on time.</em></span></span></h1>
       </div>
@@ -210,7 +211,7 @@
       <div class="tk-group"><span class="tk-l">Service</span><div class="tk-chips" data-f="service"><button type="button" class="tk-chip on" data-v="IT Management & Deployment" aria-pressed="true">IT Management & Deployment</button><button type="button" class="tk-chip" data-v="Infrastructure Build & Configuration" aria-pressed="false">Infrastructure Build & Configuration</button><button type="button" class="tk-chip" data-v="End-User & Network Support" aria-pressed="false">End-User & Network Support</button><button type="button" class="tk-chip" data-v="Maintenance & IMAC Services" aria-pressed="false">Maintenance & IMAC Services</button><button type="button" class="tk-chip" data-v="Asset Lifecycle & Recycling" aria-pressed="false">Asset Lifecycle & Recycling</button></div></div>
       <div class="tk-group"><span class="tk-l">Service level</span><div class="tk-chips" data-f="sla"><button type="button" class="tk-chip" data-v="Same business day" aria-pressed="false">Same business day</button><button type="button" class="tk-chip on" data-v="Next business day" aria-pressed="true">Next business day</button><button type="button" class="tk-chip" data-v="Scheduled project" aria-pressed="false">Scheduled project</button></div></div>
       <div class="tk-group"><label class="tk-l" for="tk-loc">Site location</label><input id="tk-loc" class="tk-input" placeholder="City, country" maxlength="60" autocomplete="off"></div>
-      <div class="tk-acts"><a href="contact.html#form" class="btn btn-blue tk-send">Send to our dispatch team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="mailto:support@fixoreit.com" class="tk-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>support@fixoreit.com</a></div>
+      <div class="tk-acts"><a href="/contact#form" class="btn btn-blue tk-send">Send to our dispatch team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="mailto:support@fixoreit.com" class="tk-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>support@fixoreit.com</a></div>
     </div>
     <div class="tk-printer" aria-live="polite">
       <div class="tk-slot" aria-hidden="true"><span></span></div>
@@ -243,20 +244,20 @@
       <div class="f-col">
         <h4>Company</h4>
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/portfolio">Portfolio</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
       <div class="f-col">
         <h4>Services</h4>
         <ul>
-          <li><a href="services.html#deployment">IT Management & Deployment</a></li>
-          <li><a href="services.html#infrastructure">Infrastructure Build & Configuration</a></li>
-          <li><a href="services.html#support">End-User & Network Support</a></li>
-          <li><a href="services.html#imac">Maintenance & IMAC Services</a></li>
-          <li><a href="services.html#assets">Asset Lifecycle & Recycling</a></li>
+          <li><a href="/services#deployment">IT Management & Deployment</a></li>
+          <li><a href="/services#infrastructure">Infrastructure Build & Configuration</a></li>
+          <li><a href="/services#support">End-User & Network Support</a></li>
+          <li><a href="/services#imac">Maintenance & IMAC Services</a></li>
+          <li><a href="/services#assets">Asset Lifecycle & Recycling</a></li>
         </ul>
       </div>
       <div class="f-col">
@@ -274,6 +275,7 @@
     </div>
   </div>
 </footer>
-<script src="assets/site.js?v=f053bac2"></script>
+<script defer src="assets/site.js?v=d9fda6e0"></script>
+<script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 </body>
 </html>
